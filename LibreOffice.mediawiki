@@ -1,0 +1,2 @@
+Shortcuts
+* open drop-down: Alt + Arrow
