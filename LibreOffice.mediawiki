@@ -6,7 +6,7 @@
 = Calc =
 
 == Shortcuts ==
-List
+[https://help.libreoffice.org/Calc/Shortcut_Keys_for_Spreadsheets List] :
 * navigate between sheets: Ctrl + PageUp/Down
 * open drop-down: Alt + Arrow
 
