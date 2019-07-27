@@ -8,5 +8,6 @@
 == Shortcuts ==
 [https://help.libreoffice.org/Calc/Shortcut_Keys_for_Spreadsheets List] :
 * navigate between sheets: Ctrl + PageUp/Down
+* navigate first/last cell in the row: Home / End
 * open drop-down: Alt + Arrow
 
