@@ -1,2 +1,12 @@
-Shortcuts
+= General =
+
+== Shortcuts ==
 * open drop-down: Alt + Arrow
+
+= Calc =
+
+== Shortcuts ==
+List
+* navigate between sheets: Ctrl + PageUp/Down
+* open drop-down: Alt + Arrow
+
