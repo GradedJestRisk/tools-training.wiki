@@ -1,0 +1,3 @@
+= Shortcuts =
+List:
+* Column mode ! Alt + Shift
