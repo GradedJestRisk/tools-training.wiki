@@ -3,3 +3,7 @@
 List:
 * close: Shift Esc
 * maximize: Ctrl Shift 4
+
+
+Settings:
+* keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
