@@ -1,3 +1,14 @@
+= Settings = 
+List:
+* select sub-words: 
+** use camelHumps
+** honor camelHumps
+
+
+= Plugin =
+List:
+* select sub-words (IntelliJ only)
+
 = Window =
 
 List:
