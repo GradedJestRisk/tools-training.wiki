@@ -4,6 +4,7 @@ List:
 ** use camelHumps
 ** honor camelHumps
 
+[https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html# Show parameters]
 
 = Plugin =
 List:
