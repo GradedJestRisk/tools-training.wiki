@@ -8,7 +8,10 @@ List:
 
 = Plugin =
 List:
-* select sub-words (IntelliJ only)
+* [https://plugins.jetbrains.com/plugin/9792-key-promoter-x Key promoter: suggest shortcuts]
+* [https://plugins.jetbrains.com/plugin/7655-limited-wip Limited WIP: Limit change size]
+* CamelHumps: select sub-words (IntelliJ only)
+* [https://plugins.jetbrains.com/plugin/7499-gittoolbox Git toolbox: inline blame]
 
 = Window =
 
