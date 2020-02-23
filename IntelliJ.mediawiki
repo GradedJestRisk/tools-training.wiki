@@ -5,6 +5,47 @@ List:
 ** honor camelHumps
 
 [https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html# Show parameters]
+= Shortcut =
+
+Must-know
+* Find:
+** file: Shift Shift
+** string: Ctrl Shift F
+* Go to : Ctrl Shift
+** test: T
+** brace: M
+** panel: Alt + Number (1 - 9)
+** last edit: Backspace (Loop)
+* Action: Ctrl Shift A
+* Rename: Shift F6
+* Select:
+** enclosing: Ctrl W
+** next: Alt J (unselect: Shift) 
+
+
+Move selection: Ctrl Shift
+* up: Up
+* down: Down
+
+Navigate: Alt Shift
+** forward: Right
+** backward: Left
+
+Find:
+* this: Ctrl F
+* next: F3
+* previous: Shift F3
+
+Paste history: Ctrl Shift V
+
+Refactor: 
+* this: Ctrl Alt Shift T
+* extract: Ctrl Alt
+** constant: C
+** method: M
+** variable: V
+** parameter: P
+
 
 = Plugin =
 List:
