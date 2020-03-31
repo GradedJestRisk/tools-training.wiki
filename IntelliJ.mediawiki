@@ -1,3 +1,11 @@
+= Java recovery kit =
+List:
+* import project
+* synchronize maven
+* mark directories with test/source
+* create test configuration Junit, running all tests
+* enable auto-build
+
 = Settings = 
 List:
 * select sub-words: 
