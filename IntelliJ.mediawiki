@@ -71,3 +71,13 @@ List:
 
 Settings:
 * keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
+
+= Debug libraries =
+
+List (eg., for knex, acquireConnection method in client.js):
+* disable search exclusion on library: node_module / knex - Mark Directory as / Cancel exclusion
+* add breakpoints : search acquireConnection and add breakpoint
+* enable stepping-in libraries: Setting / Build, Execution / Debugger / Stepping / Uncheck "Do not step into library scripts"
+
+
+You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
