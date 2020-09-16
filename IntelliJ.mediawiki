@@ -72,7 +72,25 @@ List:
 Settings:
 * keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
 
-= Debug libraries =
+= Debug =
+
+== whole application (attach) ==
+
+=== npm ===
+[https://www.jetbrains.com/help/idea/running-and-debugging-node-js.html#ws_node_debug_from_run_tw Guide]
+
+Steps:
+* add breakpoint
+* open package.json, scroll on start task
+* click Debug in the gutter: it will run the script and link it to the debugger
+* perform an action that would enter breakpoint
+* check breakpoint is reached in call stack
+
+Alternatively:
+* start anywhere with <code>node --inspect-brk bin/www</code>
+* attach debugger (how ?)
+
+== libraries ==
 
 List (eg., for knex, acquireConnection method in client.js):
 * disable search exclusion on library: node_module / knex - Mark Directory as / Cancel exclusion
