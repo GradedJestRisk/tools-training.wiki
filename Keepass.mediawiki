@@ -1,1 +1,15 @@
+= Install =
+
+Steps:
+* use snaps from automatic update : <code>snap install keepass-xc</code>
+* start, open a database
+* in general options, enable browser integration
+* install KeePassXc-Browser extension for Firefox or Chrome
+* download, grant permission and execute the shell [https://raw.githubusercontent.com/keepassxreboot/keepassxc/master/utils/keepassxc-snap-helper.sh link script] (KeePassXC  <=> KeePassXC-Browser)
+* restart OS
+* open KeePassXC, unlocking a database for which an entry possess an URL
+* open browser and key the URL
+* on KeePassXC-Browser, click Connect
+* check the credentials are filled in 
+
 [https://blog.valouille.fr/post/2018-03-27-how-to-use-keepass-xc-with-ssh-agent/ Integrate with SSH]
