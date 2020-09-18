@@ -15,4 +15,16 @@ Steps:
 = Integrate with SSH =
 KeePassXC can store SSH passphrases, and register SSH keys (ssh-add) accordingly
 
-[https://blog.valouille.fr/post/2018-03-27-how-to-use-keepass-xc-with-ssh-agent/ Integrate with SSH]
+Steps:
+* check ssh agent is running <code>pgrep -a ssh-agent</code>
+* check ssh agent socket is declared <code>env | grep SSH_AUTH_SOCK</code>
+* KeePassXC / General setings : Enable SSH integration => should turn green
+* restart KeePassXC
+* in database, create an entry, supplying the passphrase as password
+* in database entry, go to SSH agent tab
+* enter path to SSH PRIVATE key in External file
+* go back to database view
+* on entry, right-click then Add key to SSH agent (Ctrl H)
+* check key has been added <code>ssh-add -l</code>
+* then click Remove key to SSH agent (Ctrl Shift H)
+* check key has been removed <code>ssh-add -l</code>
