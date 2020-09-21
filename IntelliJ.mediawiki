@@ -1,4 +1,15 @@
-= Java recovery kit =
+Also covers: Webstorm
+
+= Language-specific configuration =
+In addition to Code Style
+
+== JavaScript ==
+List:
+* activate Node.js code assistance
+* node_modules - Mark as Excluded
+* exclude library for code search/debug
+
+== Java ==
 List:
 * import project
 * synchronize maven
@@ -99,5 +110,24 @@ List (eg., for knex, acquireConnection method in client.js):
 
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
+= Code Style =
+List:
+* can be imported from Eslint rules
+* can be imported from [https://editorconfig.org/ .editorconfig]
+
+EditorConfig properties:
+* indent_style
+* indent_size
+* tab_width
+* end_of_line
+* charset
+* trim_trailing_whitespac
+* insert_final_newline
+
+
+
+
 = Lint =
 [https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
+
+https://editorconfig.org/
