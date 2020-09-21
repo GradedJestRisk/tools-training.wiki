@@ -172,6 +172,8 @@ insert_final_newline = false
 
 </pre>
 
+=== editorconfig ===
+Prettier can read <code>.editorconfig</code> file
 
 == Lint ==
 [https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
