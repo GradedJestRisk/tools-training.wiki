@@ -111,9 +111,17 @@ List (eg., for knex, acquireConnection method in client.js):
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
 = Code Style =
+Code style is about form, not content.
+Code style is not linting, as linting perform content checking.
+In brief, it will not affect the AST
+
 List:
-* can be imported from Eslint rules
+* can be imported from Eslint rules (eg, indent)
 * can be imported from [https://editorconfig.org/ .editorconfig]
+* can be set manually in Code Style specific section
+* can be set manually in Code Style, section "Other file type"
+
+== editorconfig ==
 
 EditorConfig properties:
 * indent_style
@@ -121,13 +129,38 @@ EditorConfig properties:
 * tab_width
 * end_of_line
 * charset
-* trim_trailing_whitespac
+* trim_trailing_whitespace
 * insert_final_newline
 
+Below a sample for 2 file types
+
+<pre>
+
+root = true
+
+[*]
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+indent_style = space
+indent_size = 2
+
+[*.js]
+indent_style = space
+indent_size = 2
+quote_type = single
+spaces_around_brackets = both
+
+[*.hbs]
+insert_final_newline = false
+indent_style = space
+indent_size = 2
+
+</pre>
 
 
 
 = Lint =
 [https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
 
-https://editorconfig.org/
