@@ -110,18 +110,33 @@ List (eg., for knex, acquireConnection method in client.js):
 
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
-= Code Style =
+= Static code checking (lint) =
+
+Lint rules fall into 2 categories:
+* formatting, eg indent (make code easier to read) -  does not affect the AST
+* code-quality rules, eg no-unused-var (avoid bug introduction) - affect the AST
+
+When come against a rule violation, they can work in 2 mode :
+* alert: warn, keep code as-is. 
+* fix
+
+IntelliJ offer support in both categories:
+* read configuration file to implement rule, eg. it keys in the appropriate indent when hitting tab
+* read configuration file detect rule violation "after-the-fact", eg. by underlining it or through Code inspection (Problem Window)
+* fix rule violation, eg. in Reformat (formatting only)
+
+== Code Style ==
+
 Code style is about form, not content.
 Code style is not linting, as linting perform content checking.
-In brief, it will not affect the AST
-
+In brief, it will
 List:
 * can be imported from Eslint rules (eg, indent)
 * can be imported from [https://editorconfig.org/ .editorconfig]
 * can be set manually in Code Style specific section
 * can be set manually in Code Style, section "Other file type"
 
-== editorconfig ==
+=== editorconfig ===
 
 EditorConfig properties:
 * indent_style
@@ -160,7 +175,5 @@ indent_size = 2
 </pre>
 
 
-
-= Lint =
+== Lint ==
 [https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
-
