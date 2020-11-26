@@ -72,6 +72,7 @@ List:
 * [https://plugins.jetbrains.com/plugin/7655-limited-wip Limited WIP: Limit change size]
 * CamelHumps: select sub-words (IntelliJ only)
 * [https://plugins.jetbrains.com/plugin/7499-gittoolbox Git toolbox: inline blame]
+* [https://plugins.jetbrains.com/plugin/13308-indent-rainbow Color incorrect indentation (life-saver in YAML)]
 
 = Window =
 
