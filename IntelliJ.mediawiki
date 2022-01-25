@@ -28,15 +28,16 @@ List:
 
 Must-know
 * Find:
-** file: Shift Shift
+** file, by name: Shift Shift (you can provide initials, eg foo bar for FoozzzzBariton)
 ** string: Ctrl Shift F
 * Go to : Ctrl Shift
-** test: T
+
 ** brace: M
 ** panel: Alt + Number (1 - 9)
 ** last edit: Backspace (Loop)
 * Action: Ctrl Shift A
-* Rename: Shift F6
+* Rename file: Shift F6
+* Replace in all files: Ctrl Shift R
 * Select:
 ** enclosing: Ctrl W
 ** next: Alt J (unselect: Shift) 
@@ -65,6 +66,10 @@ Refactor:
 ** variable: V
 ** parameter: P
 
+Test:
+* go to test (matching with code): T
+* rerun last test: Ctrl F5
+* run all test from file: ?
 
 = Plugin =
 List:
