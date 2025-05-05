@@ -116,6 +116,18 @@ List (eg., for knex, acquireConnection method in client.js):
 
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
+= environment variables =
+
+== auto-completion ==
+Use bundled plugin
+
+== load in run/debug configuration ==
+Use [EnvFile](https://github.com/Ashald/EnvFile) plugin.
+In Run.debug configuration, check "Environment variables section"
+Check "Enable EnvFile".
+Check "Enable experimental integrations" (mandatory for SpringBoot).
+Add line, select `.env`file.
+
 = Static code checking (lint) =
 
 Lint rules fall into 2 categories:
