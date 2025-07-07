@@ -1,4 +1,0 @@
-= Config =
-<code>about: config</code>
-List:
-* open bookmark in new tab: <code> browser.tabs.loadBookmarksInTabs </code>
