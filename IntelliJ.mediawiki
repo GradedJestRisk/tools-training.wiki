@@ -17,6 +17,11 @@ List:
 * create test configuration Junit, running all tests
 * enable auto-build
 
+=== Spriing ====
+
+To disable inspection of Hibernate column/table mapping
+Go to Editor/Inspections/JPA and uncheck rule "Unresolved database references in annotations"
+
 = Settings = 
 List:
 * select sub-words: 
