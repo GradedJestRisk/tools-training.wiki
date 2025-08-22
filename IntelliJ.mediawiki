@@ -1,5 +1,14 @@
 Also covers: Webstorm
 
+= CLI
+
+
+```shell
+intellij-idea-ultimate . disableNonBundledPlugins nosplash &>/dev/null
+intellij-idea-ultimate . disableNonBundledPlugins nosplash </dev/null &>/dev/null &
+```
+https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html#arguments
+
 = Language-specific configuration =
 In addition to Code Style
 
