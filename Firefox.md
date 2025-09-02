@@ -2,12 +2,22 @@
 
 ## Configuration
 
-### Configuration access
+### access configuration
 
 URL
 ```
 about:config
 ```
+
+### script modification
+
+In console
+```javascript
+const name = "Open Link in New Tab";
+Services.prefs.setBoolPref(name, true);
+console.log(name, Services.prefs.getBoolPref(name));
+```
+
 ### Tabs
 
 Open bookmark in new tab: `browser.tabs.loadBookmarksInTabs`
@@ -32,17 +42,12 @@ Increase width (size)
 widget.non-native-theme.scrollbar.size.override 30
 ```
 
+### UI
 
-### Scripting
+#### Toolbar
+`Customize Toolbar` to hide the sidebar
 
-In console
-```javascript
-const name = "Open Link in New Tab";
-Services.prefs.setBoolPref(name, true);
-console.log(name, Services.prefs.getBoolPref(name));
-```
-
-### Storage
+## profile
 
 https://support.mozilla.org/en-US/kb/profiles-where-firefox-stores-user-data
 
