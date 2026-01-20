@@ -16,12 +16,14 @@ intellij-idea-ultimate . disableNonBundledPlugins nosplash </dev/null &>/dev/nul
 In addition to Code Style
 
 ### JavaScript
+
 List:
-* activate Node.js code assistance
-* node_modules - Mark as Excluded
-* exclude library for code search/debug
+- activate Node.js code assistance
+- node_modules - Mark as Excluded
+- exclude library for code search/debug
 
 ### Java
+
 List:
 - import project
 - synchronize maven
@@ -37,9 +39,9 @@ Go to Editor/Inspections/JPA and uncheck rule "Unresolved database references in
 ## Settings
 
 List:
-* select sub-words: 
-** use camelHumps
-** honor camelHumps
+- select sub-words: 
+   - use camelHumps
+   - honor camelHumps
 
 [Show parameter](https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html)
 
@@ -98,11 +100,11 @@ Test:
 ## Plugin
 
 List:
-- [https://plugins.jetbrains.com/plugin/9792-key-promoter-x Key promoter: suggest shortcuts]
-- [https://plugins.jetbrains.com/plugin/7655-limited-wip Limited WIP: Limit change size]
-- CamelHumps: select sub-words (IntelliJ only)
-- [https://plugins.jetbrains.com/plugin/7499-gittoolbox Git toolbox: inline blame]
-- [https://plugins.jetbrains.com/plugin/13308-indent-rainbow Color incorrect indentation (life-saver in YAML)]
+- [suggest shortcuts](https://plugins.jetbrains.com/plugin/9792-key-promoter-x Key promoter)
+- [Limited WIP: Limit change size](https://plugins.jetbrains.com/plugin/7655-limited-wip)
+- [select sub-words](CamelHump)
+- [Git toolbox: inline blame](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
+- [Color incorrect indentation (life-saver in YAML)](https://plugins.jetbrains.com/plugin/13308-indent-rainbow)
 
 ## Window
 
@@ -122,26 +124,26 @@ Settings:
 [https://www.jetbrains.com/help/idea/running-and-debugging-node-js.html#ws_node_debug_from_run_tw Guide]
 
 Steps:
-* add breakpoint
-* open package.json, scroll on start task
-* click Debug in the gutter: it will run the script and link it to the debugger
-* perform an action that would enter breakpoint
-* check breakpoint is reached in call stack
+- add breakpoint
+- open package.json, scroll on start task
+- click Debug in the gutter: it will run the script and link it to the debugger
+- perform an action that would enter breakpoint
+- check breakpoint is reached in call stack
 
 Alternatively:
-* start anywhere with <code>node --inspect-brk bin/www</code>
-* attach debugger (how ?)
+- start anywhere with <code>node --inspect-brk bin/www</code>
+- attach debugger (how ?)
 
 ### libraries
 
 List (eg., for knex, acquireConnection method in client.js):
-* disable search exclusion on library: node_module / knex - Mark Directory as / Cancel exclusion
-* add breakpoints : search acquireConnection and add breakpoint
-* enable stepping-in libraries: Setting / Build, Execution / Debugger / Stepping / Uncheck "Do not step into library scripts"
+- disable search exclusion on library: node_module / knex - Mark Directory as / Cancel exclusion
+- add breakpoints : search acquireConnection and add breakpoint
+- enable stepping-in libraries: Setting / Build, Execution / Debugger / Stepping / Uncheck "Do not step into library scripts"
 
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
-## environment variables =
+## environment variables
 
 ### auto-completion
 Use bundled plugin
@@ -157,49 +159,49 @@ Add line, select `.env`file.
 ## Static code checking (lint)
 
 Lint rules fall into 2 categories:
-* formatting, eg indent (make code easier to read) -  does not affect the AST
-* code-quality rules, eg no-unused-var (avoid bug introduction) - affect the AST
+- formatting, eg indent (make code easier to read) -  does not affect the AST
+- code-quality rules, eg no-unused-var (avoid bug introduction) - affect the AST
 
 When come against a rule violation, they can work in 2 mode :
-* alert: warn, keep code as-is. 
-* fix
+- alert: warn, keep code as-is. 
+- fix
 
 IntelliJ offer support in both categories:
-* read configuration file to implement rule, eg. it keys in the appropriate indent when hitting tab
-* read configuration file detect rule violation "after-the-fact", eg. by underlining it or through Code inspection (Problem Window)
-* fix rule violation, eg. in Reformat (formatting only)
+- read configuration file to implement rule, eg. it keys in the appropriate indent when hitting tab
+- read configuration file detect rule violation "after-the-fact", eg. by underlining it or through Code inspection (Problem Window)
+- fix rule violation, eg. in Reformat (formatting only)
 
 ### Code Style
 
 Setting:
-* can be imported from Eslint rules (eg, indent)
-* can be imported from [https://editorconfig.org/ .editorconfig]
-* can be set manually in Code Style specific section
-* can be set manually in Code Style, section "Other file type"
+- can be imported from Eslint rules (eg, indent)
+- can be imported from [https://editorconfig.org/ .editorconfig]
+- can be set manually in Code Style specific section
+- can be set manually in Code Style, section "Other file type"
 
 Fix
-* with Reformat (Ctrl Alt R)
-* with "Fix ESLint problems" contextual menu (launch eslint -fix)
-* with [https://prettier.io/docs/en/webstorm.html Prettier]
+- with Reformat (Ctrl Alt R)
+- with "Fix ESLint problems" contextual menu (launch eslint -fix)
+- with [https://prettier.io/docs/en/webstorm.html Prettier]
 
 #### editorconfig
 
 EditorConfig properties:
-* indent_style
-* indent_size
-* tab_width
-* end_of_line
-* charset
-* trim_trailing_whitespace
-* insert_final_newline
+- indent_style
+- indent_size
+- tab_width
+- end_of_line
+- charset
+- trim_trailing_whitespace
+- insert_final_newline
 
 Scope:
-* general (all files)
-* specific, on file extension
+- general (all files)
+- specific, on file extension
 
 Below a sample for 2 file types
 
-<pre>
+```
 
 root = true
 
@@ -215,7 +217,7 @@ spaces_around_brackets = both
 [*.hbs]
 insert_final_newline = false
 
-</pre>
+```
 
-=== ESLint ===
+### ESLint
 [https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
