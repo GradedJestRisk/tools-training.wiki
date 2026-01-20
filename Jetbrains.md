@@ -202,7 +202,6 @@ Scope:
 Below a sample for 2 file types
 
 ```
-
 root = true
 
 [*]
@@ -220,4 +219,5 @@ insert_final_newline = false
 ```
 
 ### ESLint
-[https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style Use ESLint to reformat]
+
+[Use ESLint to reformat](https://www.jetbrains.com/help/webstorm/eslint.html#ws_js_linters_eslint_using_JavaScript_Standard_Style)
