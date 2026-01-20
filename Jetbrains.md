@@ -1,113 +1,124 @@
-Also covers: Webstorm
+# Jetbrains
 
-= CLI
+Covers: IntelliJ, Webstorm
 
+## CLI
 
 ```shell
 intellij-idea-ultimate . disableNonBundledPlugins nosplash &>/dev/null
 intellij-idea-ultimate . disableNonBundledPlugins nosplash </dev/null &>/dev/null &
 ```
-https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html#arguments
 
-= Language-specific configuration =
+[Manual](https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html#arguments)
+
+## Language-specific configuration
+
 In addition to Code Style
 
-== JavaScript ==
+### JavaScript
 List:
 * activate Node.js code assistance
 * node_modules - Mark as Excluded
 * exclude library for code search/debug
 
-== Java ==
+### Java
 List:
-* import project
-* synchronize maven
-* mark directories with test/source
-* create test configuration Junit, running all tests
-* enable auto-build
+- import project
+- synchronize maven
+- mark directories with test/source
+- create test configuration Junit, running all tests
+- enable auto-build
 
-=== Spriing ====
+#### Spring
 
 To disable inspection of Hibernate column/table mapping
 Go to Editor/Inspections/JPA and uncheck rule "Unresolved database references in annotations"
 
-= Settings = 
+## Settings
+
 List:
 * select sub-words: 
 ** use camelHumps
 ** honor camelHumps
 
-[https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html# Show parameters]
-= Shortcut =
+[Show parameter](https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html)
+
+
+## Shortcut
 
 Must-know
-* Find:
-** file, by name: Shift Shift (you can provide initials, eg foo bar for FoozzzzBariton)
-** string: Ctrl Shift F
-* Go to : Ctrl Shift
+- Find:
+  - file, by name: Shift Shift (you can provide initials, eg foo bar for FoozzzzBariton)
+  - string: Ctrl Shift F
+- Go to : Ctrl Shift
+ - brace: M
+  - panel: Alt + Number (1 - 9)
+  - last edit: Backspace (Loop)
+- Action: Ctrl Shift A
+- Rename file: Shift F6
+- Replace in all files: Ctrl Shift R
+- Select:
+  - enclosing: Ctrl W
+  - next: Alt J (unselect: Shift) 
 
-** brace: M
-** panel: Alt + Number (1 - 9)
-** last edit: Backspace (Loop)
-* Action: Ctrl Shift A
-* Rename file: Shift F6
-* Replace in all files: Ctrl Shift R
-* Select:
-** enclosing: Ctrl W
-** next: Alt J (unselect: Shift) 
+Fold/collapse
+- recursively : Ctrl Alt +
+- all : Ctrl Maj +
 
+[Doc](https://www.jetbrains.com/help/rider/Code_Folding.html#different_ways_to_fold_unfold)
 
 Move selection: Ctrl Shift
-* up: Up
-* down: Down
+- up: Up
+- down: Down
 
 Navigate: Alt Shift
-** forward: Right
-** backward: Left
+- forward: Right
+- backward: Left
 
 Find:
-* this: Ctrl F
-* next: F3
-* previous: Shift F3
+- this: Ctrl F
+- next: F3
+- previous: Shift F3
 
 Paste history: Ctrl Shift V
 
 Refactor: 
-* this: Ctrl Alt Shift T
-* extract: Ctrl Alt
-** constant: C
-** method: M
-** variable: V
-** parameter: P
+- this: Ctrl Alt Shift T
+- extract: Ctrl Alt
+  - constant: C
+  - method: M
+  - variable: V
+  - parameter: P
 
 Test:
-* go to test (matching with code): T
-* rerun last test: Ctrl F5
-* run all test from file: ?
+- go to test (matching with code): T
+- rerun last test: Ctrl F5
+- run all test from file: ?
 
-= Plugin =
-List:
-* [https://plugins.jetbrains.com/plugin/9792-key-promoter-x Key promoter: suggest shortcuts]
-* [https://plugins.jetbrains.com/plugin/7655-limited-wip Limited WIP: Limit change size]
-* CamelHumps: select sub-words (IntelliJ only)
-* [https://plugins.jetbrains.com/plugin/7499-gittoolbox Git toolbox: inline blame]
-* [https://plugins.jetbrains.com/plugin/13308-indent-rainbow Color incorrect indentation (life-saver in YAML)]
-
-= Window =
+## Plugin
 
 List:
-* close: Shift Esc
-* maximize: Ctrl Shift 4
+- [https://plugins.jetbrains.com/plugin/9792-key-promoter-x Key promoter: suggest shortcuts]
+- [https://plugins.jetbrains.com/plugin/7655-limited-wip Limited WIP: Limit change size]
+- CamelHumps: select sub-words (IntelliJ only)
+- [https://plugins.jetbrains.com/plugin/7499-gittoolbox Git toolbox: inline blame]
+- [https://plugins.jetbrains.com/plugin/13308-indent-rainbow Color incorrect indentation (life-saver in YAML)]
+
+## Window
+
+List:
+- close: Shift Esc
+- maximize: Ctrl Shift 4
 
 
 Settings:
-* keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
+- keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
 
-= Debug =
+## Debug
 
-== whole application (attach) ==
+### whole application (attach)
 
-=== npm ===
+#### npm 
 [https://www.jetbrains.com/help/idea/running-and-debugging-node-js.html#ws_node_debug_from_run_tw Guide]
 
 Steps:
@@ -121,7 +132,7 @@ Alternatively:
 * start anywhere with <code>node --inspect-brk bin/www</code>
 * attach debugger (how ?)
 
-== libraries ==
+### libraries
 
 List (eg., for knex, acquireConnection method in client.js):
 * disable search exclusion on library: node_module / knex - Mark Directory as / Cancel exclusion
@@ -130,19 +141,20 @@ List (eg., for knex, acquireConnection method in client.js):
 
 You may consider option "Do not step into scripts" and add "internals*" to avoid Node.js code, but it's not working that well for me
 
-= environment variables =
+## environment variables =
 
-== auto-completion ==
+### auto-completion
 Use bundled plugin
 
-== load in run/debug configuration ==
+### load in run/debug configuration
+
 Use [EnvFile](https://github.com/Ashald/EnvFile) plugin.
 In Run.debug configuration, check "Environment variables section"
 Check "Enable EnvFile".
 Check "Enable experimental integrations" (mandatory for SpringBoot).
 Add line, select `.env`file.
 
-= Static code checking (lint) =
+## Static code checking (lint)
 
 Lint rules fall into 2 categories:
 * formatting, eg indent (make code easier to read) -  does not affect the AST
@@ -157,7 +169,7 @@ IntelliJ offer support in both categories:
 * read configuration file detect rule violation "after-the-fact", eg. by underlining it or through Code inspection (Problem Window)
 * fix rule violation, eg. in Reformat (formatting only)
 
-== Code Style ==
+### Code Style
 
 Setting:
 * can be imported from Eslint rules (eg, indent)
@@ -170,7 +182,7 @@ Fix
 * with "Fix ESLint problems" contextual menu (launch eslint -fix)
 * with [https://prettier.io/docs/en/webstorm.html Prettier]
 
-=== editorconfig ===
+#### editorconfig
 
 EditorConfig properties:
 * indent_style
