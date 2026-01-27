@@ -38,45 +38,90 @@ Go to Editor/Inspections/JPA and uncheck rule "Unresolved database references in
 
 ## Settings
 
-List:
-- select sub-words: 
+
+### Editor
+
+#### Selection
+
+Select sub-words: 
    - use camelHumps
    - honor camelHumps
 
-[Show parameter](https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html)
+#### Hints
 
+[Show parameter name](https://www.jetbrains.com/help/webstorm/viewing-method-parameter-information.html)
 
-## Shortcut
+#### Tools
 
-Must-know
-- Find:
-  - file, by name: Shift Shift (you can provide initials, eg foo bar for FoozzzzBariton)
-  - string: Ctrl Shift F
-- Go to : Ctrl Shift
+Keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
+
+## Project
+
+Always Select Opened File
+
+## Structure
+
+Always Select Opened statement
+
+## Keyboard shortcuts
+
+### Resize
+
+Presentation mode: `tpm` (Toogle Presentation Mode)
+- go fullscren (hide OS bar)
+- hide all tools windows
+- increase zoom level
+
+Zoom:  
+- in: Ctrl Alt Shift = (no Numpad)
+- out: Ctrl Alt Shift - (no Numpad)
+
+Change font size: Ctrl + Wheel
+Changing font size only modifies current window (editor, terminal) font size.
+
+### Navigate IDE
+
+Go to panel: Alt + Number (1 - 9)
+
+Find:
+- all (file, actions), by name: Shift Shift (you can provide initials, eg `fb` for `FooBar.js`)
+- file, by name: Ctrl Shift N (you can provide initials, eg `fb` for `FooBar.js`)
+- actions, by name: Ctrl Shift A
+- string, in all files: Ctrl Shift F
+
+### Navigate source
+
+Go to : Ctrl Shift
  - brace: M
   - panel: Alt + Number (1 - 9)
   - last edit: Backspace (Loop)
-- Action: Ctrl Shift A
-- Rename file: Shift F6
-- Replace in all files: Ctrl Shift R
-- Select:
-  - enclosing: Ctrl W
-  - next: Alt J (unselect: Shift) 
+
+Previous location in source : Alt Shift
+- forward: Right
+- backward: Left
+
+### Fold
+
+[Doc](https://www.jetbrains.com/help/rider/Code_Folding.html#different_ways_to_fold_unfold)
 
 Fold/collapse
 - recursively : Ctrl Alt +
 - all : Ctrl Maj +
 
-[Doc](https://www.jetbrains.com/help/rider/Code_Folding.html#different_ways_to_fold_unfold)
+### Modify source
+- Action: Ctrl Shift A
+- Rename file: Shift F6
+- Replace in all files: Ctrl Shift R
+
+- Select:
+  - enclosing: Ctrl W
+  - next: Alt J (unselect: Shift) 
 
 Move selection: Ctrl Shift
 - up: Up
 - down: Down
 
-Navigate: Alt Shift
-- forward: Right
-- backward: Left
-
+### Find
 Find:
 - this: Ctrl F
 - next: F3
@@ -84,13 +129,23 @@ Find:
 
 Paste history: Ctrl Shift V
 
-Refactor: 
-- this: Ctrl Alt Shift T
-- extract: Ctrl Alt
+### Refactor
+
+Refactor : Ctrl Alt Shift T
+
+Extract: Ctrl Alt
   - constant: C
   - method: M
   - variable: V
   - parameter: P
+
+## Window
+
+List:
+- close: Shift Esc
+- maximize: Ctrl Shift 4
+
+### Test
 
 Test:
 - go to test (matching with code): T
@@ -106,15 +161,6 @@ List:
 - [Git toolbox: inline blame](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
 - [Color incorrect indentation (life-saver in YAML)](https://plugins.jetbrains.com/plugin/13308-indent-rainbow)
 
-## Window
-
-List:
-- close: Shift Esc
-- maximize: Ctrl Shift 4
-
-
-Settings:
-- keep tools pinned on left: Show tools windows bar (Appearance / Windows options / Show tools windows bar)
 
 ## Debug
 
