@@ -4,10 +4,16 @@ Covers: IntelliJ, Webstorm
 
 ## CLI
 
+Start the project in current folder, and detach
 ```shell
-intellij-idea-ultimate . disableNonBundledPlugins nosplash &>/dev/null
+webstorm . nosplash &>/dev/null &>/dev/null &
+```
+
+Start, disabling all plugins (troubleshooting), and detach
+```shell
 intellij-idea-ultimate . disableNonBundledPlugins nosplash </dev/null &>/dev/null &
 ```
+
 
 [Manual](https://www.jetbrains.com/help/idea/working-with-the-ide-features-from-command-line.html#arguments)
 
