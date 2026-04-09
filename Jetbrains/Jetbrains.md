@@ -32,10 +32,13 @@ List:
 
 List:
 - import project
-- synchronize maven
-- mark directories with test/source
-- create test configuration Junit, running all tests
-- enable auto-build
+- synchronize maven or gradle
+- check directories with test/source in project structure
+- create a test configuration using Junit, run all tests
+- create a run/debug configuration, select environment variables
+- enable auto-build (incremental)
+
+
 
 #### Spring
 
@@ -166,6 +169,13 @@ List:
 - [select sub-words](CamelHump)
 - [Git toolbox: inline blame](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
 - [Color incorrect indentation (life-saver in YAML)](https://plugins.jetbrains.com/plugin/13308-indent-rainbow)
+
+## Compile
+
+Java compiled `.class` folder (aka output or target folder) is set in Project Setting / module entry / Path tab.
+```text
+$PATH\target\classes
+```
 
 
 ## Debug
