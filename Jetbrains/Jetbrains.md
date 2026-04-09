@@ -177,6 +177,8 @@ Java compiled `.class` folder (aka output or target folder) is set in Project Se
 $PATH\target\classes
 ```
 
+In case it conflicts with the external build tool, you can change the location so it is no longer shared
+[Reference](https://www.jetbrains.com/help/idea/compiling-applications.html#compile_module)
 
 ## Debug
 
